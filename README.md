@@ -1,2 +1,2 @@
-# Potential_Statistics_Portfolio_Projects
-My potential statistics portfolio projects.
+# Potential Statistician Portfolio
+Turning data into decisions with clean code, clear analysis, and reproducible results.
