@@ -1,0 +1,116 @@
+# -------------------------
+# Secrets and credentials
+# -------------------------
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+credentials/
+secrets/
+config.local.*
+
+# -------------------------
+# Operating-system files
+# -------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -------------------------
+# Editors and IDEs
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# -------------------------
+# R
+# -------------------------
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# -------------------------
+# Data
+# -------------------------
+data/raw/
+data/private/
+data/confidential/
+data/restricted/
+
+# Generated or intermediate datasets
+data/interim/
+data/processed/
+data/generated/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# -------------------------
+# Statistical and ML outputs
+# -------------------------
+models/
+model-checkpoints/
+results/generated/
+outputs/
+exports/
+
+# Experiment tracking
+runs/
+mlruns/
+wandb/
+.tensorboard/
+
+# Common serialized model files
+*.pkl
+*.pickle
+*.joblib
+*.rds
+*.RData
+
+# -------------------------
+# Reports and figures
+# -------------------------
+figures/generated/
+reports/generated/
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# -------------------------
+# Temporary files
+# -------------------------
+tmp/
+temp/
+.cache/
+*.tmp
+*.bak
