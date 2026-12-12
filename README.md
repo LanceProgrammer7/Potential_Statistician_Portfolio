@@ -32,7 +32,7 @@ Methods included:
 - Effect-size interpretation
 - Practical significance assessment
 
-[View project](projects/ab-test-analysis/)
+[View project](https://github.com/users/LanceProgrammer7/projects/17/views/1)
 ### 2. Regression Analysis
 Investigated the relationship between [outcome variable] and potential
 explanatory variables.
@@ -46,7 +46,7 @@ Methods included:
 - Model interpretation
 - Sensitivity analysis
 
-[View project](projects/regression-analysis/)
+[View project](https://github.com/users/LanceProgrammer7/projects/18/views/1)
 ### 3. Survey or Population Analysis
 Analyzed [survey, health, education, employment, or public-use] data to
 examine differences between groups and identify important patterns.
@@ -60,7 +60,7 @@ Methods included:
 - Visualization
 - Discussion of possible bias and limitations
 
-[View project](projects/survey-analysis/)
+[View project](https://github.com/users/LanceProgrammer7/projects/19/views/1)
 ## Potential Selected Findings
 Examples of findings from the projects include:
 - [Finding supported by your analysis]
